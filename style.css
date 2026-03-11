@@ -1,0 +1,89 @@
+body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #2a9d8f;
+      color: white;
+      padding: 15px;
+      overflow: hidden;
+    }
+    .navbar .logo {
+      display: inline-block;
+      font-size: 1.5em;
+      font-weight: bold;
+      margin-right: 30px;
+    }
+    .navbar ul {
+      display: inline-block;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar .username {
+      float: right;
+      font-size: 1em;
+    }
+
+    /* Hero Section with Grid */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      height: 100vh; /* Full viewport height */
+      background: #f1faee;
+    }
+    .hero .left {
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero .left h1 {
+      font-size: 3em;
+      color: #2a9d8f;
+      margin-bottom: 20px;
+    }
+    .hero .left p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+      color: #333;
+    }
+    .hero .left button {
+      background: #2a9d8f;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .hero .left button:hover {
+      background: #6f1d4a;
+    }
+    .hero .right {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero .right img {
+      max-width: 75%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    img{
+        width: 10%s;
+        height: 3vw;
+        border-radius: 50%;
+    }
